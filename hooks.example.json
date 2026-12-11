@@ -1,0 +1,100 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" start",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" prompt",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" stop",
+            "timeout": 1920
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" notify",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" ask",
+            "timeout": 1920
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" asked",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" perm",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/path/to/python.exe\" \"C:/path/to/claude-code-telegram-desk/hook.py\" end",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

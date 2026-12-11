@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Runtime data: messages, sessions, logs, images
+state/
+
+# Optional local Whisper install
+whisper-venv/
+whisper-models/
+
+# Python
+__pycache__/
+*.pyc
+*.bak*
+
+# Local tools and OS files
+.claude/
+.vscode/
+.idea/
+venv/
+.venv/
+Thumbs.db
+desktop.ini
