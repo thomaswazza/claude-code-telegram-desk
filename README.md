@@ -10,6 +10,14 @@ Each terminal pings you when it's done or stuck. Your reply goes to that exact s
 
 <sub>Animated illustration of the flow, made in code: [docs/demo.html](docs/demo.html).</sub>
 
+## Why I built this
+
+Two things kept bugging me.
+
+Sending Claude Code anything other than text is a pain: a screenshot of a bug, a photo of a whiteboard, a quick voice note when typing is too slow. With this bot, I just drop it in the chat, like I would with a friend, and the right session gets it.
+
+And there's a trap when you work with agents: feeling guilty every time you leave your desk without having launched something first. Now I don't have to. I can start a task, answer a question or unblock a session from my phone, wherever I am.
+
 ## What it does
 
 - **One chat for every session.** Each open Claude Code terminal reports to the same bot, labelled with its folder name. Reply to a message to answer that session. A plain message goes to the last session that wrote to you.
