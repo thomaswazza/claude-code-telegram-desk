@@ -12,11 +12,11 @@ Each terminal pings you when it's done or stuck. Your reply goes to that exact s
 
 ## Why I built this
 
-Two things kept bugging me.
+I wanted to reach my computer and my coding sessions when I'm not in front of it. On the train, in a queue, on the sofa: see what each session is doing, answer it, start a new one.
 
-Sending Claude Code anything other than text is a pain: a screenshot of a bug, a photo of a whiteboard, a quick voice note when typing is too slow. With this bot, I just drop it in the chat, like I would with a friend, and the right session gets it.
+A nice bonus: sending Claude Code something other than text gets easy. A screenshot of a bug, a photo of a whiteboard, a voice note when typing is too slow: I drop it in the chat, like I would with a friend, and the right session gets it.
 
-And there's a trap when you work with agents: feeling guilty every time you leave your desk without having launched something first. Now I don't have to. I can start a task, answer a question or unblock a session from my phone, wherever I am.
+**Side effect, you've been warned.** Now that my sessions fit in my pocket, I feel a little guilty when none of them is running. Leaving the house without launching something feels wrong. Nobody is forcing me, of course. The bot doesn't judge you. You might.
 
 ## What it does
 
